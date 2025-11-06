@@ -5,6 +5,7 @@ import ProfileSections from "./components/ProfileSections";
 function App() {
   return (
     <>
+      {/* передавать в виде пропсов (получать сюда из констант и userProfile и sections) */}
       <Description />
       <ProfileSections />
     </>

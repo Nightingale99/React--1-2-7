@@ -18,8 +18,10 @@ export const sections: Section[] = [
     title: "Местоположение",
     content: (
       <>
+        {/* убрать проверку в content и вынести на уровень рендера card (isHidden) */}
         {userProfile.location && (
           <>
+            {/*вместо fieldLabels писать текст напрямую*/}
             <span>{fieldLabels[0] + userProfile.location.country}</span>
             <span>{fieldLabels[1] + userProfile.location.city}</span>
             {userProfile.location.address && (
@@ -34,6 +36,7 @@ export const sections: Section[] = [
     title: "Интересы",
     content: (
       <>
+        {/* убрать проверку в content и вынести на уровень рендера card (isHidden) */}
         {userProfile.interests && userProfile.interests.length > 0 && (
           <ul>
             {userProfile.interests?.map((el) => (
